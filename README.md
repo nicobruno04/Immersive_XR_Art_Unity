@@ -4,8 +4,7 @@ An experimental virtual reality experience developed by Team 3 at Kunstacademie 
 
 ## Demo
 
-- **Gameplay / VR walkthrough:** [Watch the video](VIDEO_URL)
-- **Android APK:** [Download the VR build](APK_RELEASE_URL)
+- **Gameplay / VR walkthrough:** [Watch the video](https://drive.google.com/file/d/1fbzEkVEpIfNoJK5VorZt8tQ2fK1dJoTw/view?usp=share_link)
   
 ## Project Overview
 
@@ -50,10 +49,3 @@ flowchart TD
 ```
 
 The architecture supports additive asynchronous loading for relevant experiences. Individual interactions remain experience-specific, while shared systems are accessible from the MAIN scene.
-
-## Engineering Challenges and Limitations
-
-- Balancing real-time visual effects with standalone VR hardware constraints.
-- Maintaining continuity between environments without disorienting the user.
-- Preventing duplicate scene loading and preserving shared system references.
-- The LiDAR experience is currently limited to approximately 25,000 particles before the frame rate begins to fall below the 70 FPS target.
