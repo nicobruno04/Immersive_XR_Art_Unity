@@ -6,8 +6,7 @@ An experimental virtual reality experience developed by Team 3 at Kunstacademie 
 
 - **Gameplay / VR walkthrough:** [Watch the video](VIDEO_URL)
 - **Android APK:** [Download the VR build](APK_RELEASE_URL)
-- **Technical documentation:** [Technical Design Document](./Technical%20Design%20Document%20-%20ART.pdf)
-
+  
 ## Project Overview
 
 The prototype connects several independent art experiences through a central interactive hub. It uses modular scene architecture to provide a coherent experience while balancing performance and VR comfort on standalone headsets.
@@ -52,35 +51,9 @@ flowchart TD
 
 The architecture supports additive asynchronous loading for relevant experiences. Individual interactions remain experience-specific, while shared systems are accessible from the MAIN scene.
 
-## Running the Prototype
-
-1. Download the APK from the release link above.
-2. Sideload it onto a compatible Meta Quest 2 or Quest 3 headset using an authorized installation method.
-3. Launch the application and use standard VR controllers to explore the experiences.
-
-The prototype supports seated and room-scale use. Hand tracking is not currently supported.
-
 ## Engineering Challenges and Limitations
 
 - Balancing real-time visual effects with standalone VR hardware constraints.
 - Maintaining continuity between environments without disorienting the user.
 - Preventing duplicate scene loading and preserving shared system references.
 - The LiDAR experience is currently limited to approximately 25,000 particles before the frame rate begins to fall below the 70 FPS target.
-
-## Team
-
-Developed collaboratively by Team 3:
-
-- Adriaan Pronk
-- María Meseguer
-- Nicolò Bruno
-- Riley Boekestijn
-- Yaiza Etman
-
-The technical highlights above describe the team's implementation as documented in the Technical Design Document.
-
-## Repository Status
-
-This repository is a portfolio showcase of the developed prototype. The original Unity source project is currently unavailable. The demonstration video, compiled APK and technical documentation are intended to provide evidence of the project and its technical design.
-
-Third-party assets and packages used in the original project remain subject to their respective licenses.
